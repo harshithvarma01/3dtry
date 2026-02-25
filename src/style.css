@@ -1,0 +1,106 @@
+:root {
+  --ocean-deep: #001e36;
+  --ocean-surface: #004d7a;
+  --gold: #ffd700;
+  --parchment: #fdf5e6;
+  --wood: #8b4513;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  font-family: 'Georgia', serif; /* Pirate-y font */
+  background: var(--ocean-deep);
+  color: var(--parchment);
+}
+
+canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 0;
+}
+
+#loading-screen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: var(--ocean-deep);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+  transition: opacity 1s ease-out;
+}
+
+#ui-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none; /* Let clicks pass through to canvas */
+  z-index: 10;
+}
+
+.overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(0, 30, 54, 0.9);
+  border: 4px solid var(--gold);
+  border-radius: 12px;
+  padding: 2rem;
+  text-align: center;
+  pointer-events: auto; /* Enable clicks on the overlay */
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+  max-width: 80%;
+  max-height: 80%;
+  overflow-y: auto;
+  transition: opacity 0.3s, transform 0.3s;
+}
+
+.overlay.hidden {
+  opacity: 0;
+  transform: translate(-50%, -40%);
+  pointer-events: none;
+}
+
+.overlay.active {
+  opacity: 1;
+  transform: translate(-50%, -50%);
+}
+
+#intro h1 {
+  color: var(--gold);
+  text-shadow: 2px 2px 4px black;
+}
+
+button.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: transparent;
+  border: none;
+  color: var(--gold);
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.skill-item, .cert-item, .crew-item {
+  background: rgba(255, 255, 255, 0.1);
+  margin: 0.5rem;
+  padding: 1rem;
+  border-radius: 8px;
+  border-left: 4px solid var(--gold);
+}
+
+h2 {
+  color: var(--gold);
+  border-bottom: 2px solid var(--wood);
+  padding-bottom: 0.5rem;
+}

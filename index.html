@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pirate Captain Portfolio</title>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body>
+  <canvas id="bg"></canvas>
+
+  <div id="loading-screen">
+    <h1>Hoisting the Sails...</h1>
+    <div class="progress-bar">
+      <div class="progress"></div>
+    </div>
+  </div>
+
+  <div id="ui-container">
+
+
+    <div id="skills-overlay" class="overlay hidden">
+      <button class="close-btn">X</button>
+      <h2>Navigator's Chart (Skills)</h2>
+      <div class="content">
+        <div class="skill-item">JavaScript (ES6+)</div>
+        <div class="skill-item">Three.js / WebGL</div>
+        <div class="skill-item">React / Vite</div>
+        <div class="skill-item">Node.js</div>
+      </div>
+    </div>
+
+    <div id="treasure-overlay" class="overlay hidden">
+      <button class="close-btn">X</button>
+      <h2>The Treasure Chest (Certificates)</h2>
+      <div class="content">
+        <div class="cert-item">Google UX Design</div>
+        <div class="cert-item">AWS Certified Developer</div>
+        <div class="cert-item">Meta Frontend Dev</div>
+      </div>
+    </div>
+
+    <div id="crew-overlay" class="overlay hidden">
+      <button class="close-btn">X</button>
+      <h2>The Crew (Achievements)</h2>
+      <div class="content">
+        <div class="crew-item">
+          <h3>First Mate</h3>
+          <p>Led team of 5 devs</p>
+        </div>
+        <div class="crew-item">
+          <h3>Sniper</h3>
+          <p>Squashed 100+ bugs</p>
+        </div>
+        <div class="crew-item">
+          <h3>Cook</h3>
+          <p>Optimized bundle size by 40%</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
